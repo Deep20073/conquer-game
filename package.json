@@ -1,0 +1,12 @@
+{
+  "name": "conquer-game",
+  "version": "1.0.0",
+  "private": true,
+  "description": "联机征服城邦类游戏（实时多人对战）",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "ws": "^8.18.0"
+  }
+}
