@@ -1,0 +1,4 @@
+node_modules/
+_pnpm-store/
+_pnpm-cache/
+cloudflared.exe
