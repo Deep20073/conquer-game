@@ -1,0 +1,7 @@
+# Render 一键部署蓝图（配合 GitHub 仓库使用）
+services:
+  - type: web
+    name: conquer-game
+    runtime: docker
+    plan: free
+    healthCheckPath: /
